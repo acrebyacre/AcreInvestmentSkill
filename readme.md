@@ -64,6 +64,7 @@
 | 口述笔记整理   | “整理口述 XXX”“整理语音内容 XXX”“整理口头思考 XXX”（XXX 代表口述或语音转写内容） | `oral-summary`                     |
 | 会议纪要整理   | “整理会议录音 XXX”“整理业绩电话会 XXX”“整理股东会 XXX”“校对或补齐会议转录稿 XXX” | `meeting-transcript`               |
 | 总结阅读材料   | “总结观点 XXX”（XXX 代表某个阅读材料）             | `source-summary`                   |
+| 书籍压缩 | “压缩书籍 XXX”“压缩电子书 XXX”“逐章概述 XXX”“book summary XXX”（XXX 代表具体书籍名称） | `book-summary` |
 | 投资人研究    | “分析投资人 XXX”（XXX 代表投资人）               | `investor-research`                |
 | 事件梳理     | “梳理 XXX”（XXX 代表某个事件）                 | `event-timeline`                   |
 | 行业研究     | “分析 XXX 行业”（XXX 代表行业）                | `industry-research`                |
@@ -85,6 +86,7 @@
 | 口述笔记整理       | “整理口述 XXX”“整理语音内容 XXX”“整理口头思考 XXX”（XXX 代表口述或语音转写内容）        | [oral-summary](oral-summary/SKILL.md)                                         | 忠实整理为完整书面笔记，不擅自总结或补充观点 |
 | 会议纪要整理   | “整理会议录音 XXX”“整理业绩电话会 XXX”“整理股东会 XXX”“校对或补齐会议转录稿 XXX”       | [meeting-transcript](meeting-transcript/SKILL.md)                             | 保留完整会议进程，补齐缺失片段并核验关键数据 |
 | 阅读材料观点提炼      | “总结观点 XXX”（XXX 代表某个阅读材料）                                  | [source-summary](source-summary/SKILL.md)                                     |                      |
+| 书籍压缩 | “压缩书籍 XXX”“压缩电子书 XXX”“逐章概述 XXX”“book summary XXX”（XXX 代表具体书籍名称） | [book-summary](book-summary/SKILL.md) | 保留原书章节结构，默认保留15%—30%篇幅，独立呈现编者解读，输出 PDF 和 EPUB |
 | 投资人研究         | “分析投资人 XXX”（XXX 代表投资人）                                     | [investor-research](investor-research/SKILL.md)                               |                      |
 | 事件梳理          | “梳理 XXX”（XXX 代表某个事件）                                       | [event-timeline](event-timeline/SKILL.md)                                     | 常用于梳理公司发展时间线         |
 | **行业研究**      |                                                            |                                                                               |                      |
