@@ -66,8 +66,6 @@
 | 总结阅读材料   | “总结观点 XXX”（XXX 代表某个阅读材料）             | `source-summary`                   |
 | 书籍压缩（含前置目录及按需注释） | “压缩书籍 XXX”“压缩电子书 XXX”“逐章概述 XXX”“book summary XXX”（XXX 代表具体书籍名称） | `book-summary` |
 | 雪球原帖整理 | “整理雪球原帖”“整理雪球备份”“生成雪球原帖档案” | `xueqiu-archive` |
-
-雪球归档的输入是已备份的 Markdown 或纯文本，不是雪球主页链接。上传文件后说「把这份雪球备份整理成一份 PDF」；按作者实际讨论的问题归类，导出前复核归属。
 | 投资人研究    | “分析投资人 XXX”（XXX 代表投资人）               | `investor-research`                |
 | 事件梳理     | “梳理 XXX”（XXX 代表某个事件）                 | `event-timeline`                   |
 | 行业研究     | “分析 XXX 行业”（XXX 代表行业）                | `industry-research`                |
@@ -79,6 +77,8 @@
 | 公司对比研究   | “对比 XXX”（XXX 代表一组公司）                 | `company-compare`                  |
 | 市场预期     | “市场对 XXX 公司的预期”（XXX 代表公司）            | `market-expectation`               |
 | 投资机会对比研究 | “对比投资机会 XXX”（XXX 代表一组公司）             | `opportunity-compare`              |
+
+雪球归档的输入是已备份的 Markdown 或纯文本，不是雪球主页链接。上传文件后说「把这份雪球备份整理成一份 PDF」；按作者实际讨论的问题归类，导出前复核归属。
 
 ## 8. Skill目录
 
